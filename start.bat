@@ -1,6 +1,6 @@
 @echo off
 title 画师作品集 - 本地服务器
-cd /d "C:\Users\ZYQYY\OneDrive\Desktop\webui"
+cd /d "%~dp0"
 
 echo 正在启动本地服务器...
 start "SSH 隧道" cmd /c "ssh -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30 -R 80:127.0.0.1:8080 nokey@localhost.run & pause"
